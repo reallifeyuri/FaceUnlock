@@ -1,5 +1,5 @@
 # FaceUnlock
-A neat Face-ID like unlock tool for Mac. Work in Progress.
+A neat Face-ID like unlock tool for Mac. 
 [README.md](https://github.com/user-attachments/files/36568376/README.md)
 # Face Unlock for Mac
 
